@@ -1,3 +1,4 @@
+![logo](https://github.com/ayushnawalpathak23/ayushnawalpathak23/blob/main/Black%20and%20White%20Illustrative%20Linkedin%20Banner.png)
 <h1 align="center">Hi 👋, I'm Ayush Pathak</h1>
 <h3 align="center">A passionate web developer</h3>
 
