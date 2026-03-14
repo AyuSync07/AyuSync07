@@ -11,7 +11,6 @@
 </div>
 
 ### 📖 About Me
-- 🔭 **Currently Working On:** [K-Folio](https://github.com/MLSAKIIT/K-Folio)
 - 💡 **Interests:** Crafting efficient web solutions and exploring the latest tech stacks.
 - ⚡ **Fun Fact:** Always curious about Tech—if it's new, I'm diving in.
 
@@ -19,7 +18,7 @@
 
 ### 🛠️ Tech Stack & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,ts,react,tailwind,nextjs,nodejs,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,tailwind,git,github,vscode" />
 </p>
 
 ---
