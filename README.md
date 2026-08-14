@@ -25,5 +25,5 @@
 
 ### 📉 Contribution Activity
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushnawalpathak23&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true" width="100%" alt="Ayush's Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyuSync07&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true" width="100%" alt="Ayush's Contribution Graph" />
 </div>
