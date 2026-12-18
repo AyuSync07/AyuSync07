@@ -1,29 +1,26 @@
-<div align="center">
-  <img src="https://github.com/ayushnawalpathak23/ayushnawalpathak23/blob/main/Black%20and%20White%20Illustrative%20Linkedin%20Banner.png" width="100%" />
+<a href="https://ayusync07-orbit.aglowelderberry64.chatgpt.site/"><img src="./orbit.svg" width="100%" alt="Ayush Pathak at KIIT. Explore my public repositories as planets."></a>
 
-  # Hey there! I'm Ayush Pathak 👋
-  ### 👨‍💻 Web Developer | Tech Enthusiast | Curious
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayush-nawal-pathak-294430393)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushnawalpathak23)
-
-  ---
-</div>
-
-### 📖 About Me
-- 💡 **Interests:** Crafting efficient web solutions and exploring the latest tech stacks.
-- ⚡ **Fun Fact:** Always curious about Tech—if it's new, I'm diving in.
-
----
-
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,tailwind,git,github,vscode" />
+<p align="center">
+  <a href="https://ayusync07-orbit.aglowelderberry64.chatgpt.site/"><strong>Explore all repositories in 3D</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ayush-nawal-pathak-294430393/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/AyuSync07?tab=repositories">GitHub repositories</a>
 </p>
 
----
+I’m Ayush, a computer science student at KIIT in Bhubaneswar. I build web apps with TypeScript and React. In my [solar system](https://ayusync07-orbit.aglowelderberry64.chatgpt.site/), the eight planets show my most recent pushes. Search by name or language to explore older projects.
 
-### 📉 Contribution Activity
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyuSync07&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true" width="100%" alt="Ayush's Contribution Graph" />
-</div>
+### Eight recent projects
+
+<!-- orbit-start -->
+- [`Expense-Tracker`](https://github.com/AyuSync07/Expense-Tracker) · JavaScript
+- [`Github-Workflow-Demo`](https://github.com/AyuSync07/Github-Workflow-Demo) · JavaScript
+- [`CampusConnect`](https://github.com/AyuSync07/CampusConnect)
+- [`Hack4IMPACTTrack2-SyncAsync`](https://github.com/AyuSync07/Hack4IMPACTTrack2-SyncAsync) · TypeScript
+- [`intern-net`](https://github.com/AyuSync07/intern-net) · TypeScript
+- [`OMNIPROCTOR`](https://github.com/AyuSync07/OMNIPROCTOR) · TypeScript
+- [`K-Folio`](https://github.com/AyuSync07/K-Folio) · TypeScript
+- [`winter-bootcamp-konnexions`](https://github.com/AyuSync07/winter-bootcamp-konnexions)
+<!-- orbit-end -->
+
+### Around campus
+
+[IoT Lab KIIT](https://github.com/iot-lab-kiit/iotkiit-official) · [KIIT Fest Reaction Game](https://github.com/Supreetpatel/kiitfest-reaction-game)
