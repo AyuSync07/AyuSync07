@@ -54,4 +54,4 @@ I’m Ayush, a computer science student at KIIT in Bhubaneswar, class of 2029. I
 
 ## Contribution activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyuSync07&amp;bg_color=080918&amp;color=CDBBFF&amp;line=A58BFF&amp;point=77DFFF&amp;hide_border=true&amp;area=true&amp;area_color=7952D6&amp;hide_title=true" width="100%" alt="Ayush Pathak’s recent GitHub contributions" />
+<img src="./assets/activity-graph.svg" width="100%" alt="Ayush Pathak’s recent GitHub contributions" />
