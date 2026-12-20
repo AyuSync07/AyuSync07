@@ -33,7 +33,7 @@ I’m Ayush, a computer science student at KIIT in Bhubaneswar, class of 2029. I
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/AyuSync07/CampusConnect">Campus Connect</a></strong>
+      <strong><a href="https://github.com/AyuSync07/URL-SHORTNER-API">SNIP-URL SHORTNER</a></strong>
       <p>A hackathon starter for discovering campus events and managing sign-ups.</p>
     </td>
     <td width="50%" valign="top">
