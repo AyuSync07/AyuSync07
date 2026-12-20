@@ -46,9 +46,12 @@ I’m Ayush, a computer science student at KIIT in Bhubaneswar, class of 2029. I
 <details>
   <summary>More projects and work around KIIT</summary>
 
-- [K-Folio](https://github.com/AyuSync07/K-Folio) · [GitHub Workflow Demo](https://github.com/AyuSync07/Github-Workflow-Demo)
-- [Hack4IMPACT](https://github.com/AyuSync07/Hack4IMPACTTrack2-SyncAsync) · [Konnexions Winter Bootcamp](https://github.com/AyuSync07/winter-bootcamp-konnexions)
-- [IoT Lab KIIT](https://github.com/iot-lab-kiit/iotkiit-official) · [KIIT Fest Reaction Game](https://github.com/Supreetpatel/kiitfest-reaction-game)
+- [K-Folio](https://github.com/AyuSync07/K-Folio)
+- [GitHub Workflow Demo](https://github.com/AyuSync07/Github-Workflow-Demo)
+- [Hack4IMPACT](https://github.com/AyuSync07/Hack4IMPACTTrack2-SyncAsync)
+- [Konnexions Winter Bootcamp](https://github.com/AyuSync07/winter-bootcamp-konnexions)
+- [IoT Lab KIIT](https://github.com/iot-lab-kiit/iotkiit-official)
+- [KIIT Fest Reaction Game](https://github.com/Supreetpatel/kiitfest-reaction-game)
 
 </details>
 
